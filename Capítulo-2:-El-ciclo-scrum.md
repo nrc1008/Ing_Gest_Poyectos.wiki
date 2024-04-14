@@ -8,25 +8,25 @@ Las reuniones diarias de Scrum permiten a los desarrolladores actualizar al equi
 
 # Glosario de términos
 
-1. Roles: Funciones clave en Scrum, como el propietario del producto, el desarrollador y el Scrum Master. 
+1. **Roles:** Funciones clave en Scrum, como el propietario del producto, el desarrollador y el Scrum Master. 
 
-2. Artefactos: Componentes importantes de Scrum, como la Pila del Producto y la Pila del Sprint. 
+2. **Artefactos:** Componentes importantes de Scrum, como la Pila del Producto y la Pila del Sprint.
 
-3. Pila del Producto: Lista de requisitos del cliente gestionados durante el desarrollo del producto. 
+3. **Sprint:** Iteraciones en Scrum que producen incrementos del producto evaluados en reuniones específicas. 
 
-4. Pila del Sprint: Lista de tareas planificadas para completar durante un sprint específico. 
+4. **Pila del Producto:** Lista de requisitos del cliente gestionados durante el desarrollo del producto. 
 
-5. Sprint: Iteraciones en Scrum que producen incrementos del producto evaluados en reuniones específicas. 
+5. **Pila del Sprint:** Lista de tareas planificadas para completar durante un sprint específico.   
 
-6. Planificación del Sprint: Proceso dividido en dos partes lideradas por el propietario del producto y el equipo de desarrollo. 
+6. **Planificación del Sprint:** Proceso dividido en dos partes lideradas por el propietario del producto y el equipo de desarrollo. 
 
-7. Reuniones diarias de Scrum: Actualizaciones breves sobre el progreso y los impedimentos del equipo. 
+7. **Reuniones diarias de Scrum:** Actualizaciones breves sobre el progreso y los impedimentos del equipo. 
 
-8. Revisión del Sprint: Reunión al final de un sprint para mostrar el incremento del producto y recoger sugerencias. 
+8. **Revisión del Sprint:** Reunión al final de un sprint para mostrar el incremento del producto y recoger sugerencias. 
 
-9. Retrospectiva del Sprint: Reunión para reflexionar sobre el proceso de trabajo y planificar mejoras futuras. 
+9. **Retrospectiva del Sprint:** Reunión para reflexionar sobre el proceso de trabajo y planificar mejoras futuras. 
 
-10. Medición y estimación ágil: Enfoque utilizado en Scrum para estimar el trabajo pendiente y planificar de manera efectiva. 
+10. **Medición y estimación ágil:** Enfoque utilizado en Scrum para estimar el trabajo pendiente y planificar de manera efectiva. 
 
 # Diagrama conceptual
 # Preguntas de comprensión
