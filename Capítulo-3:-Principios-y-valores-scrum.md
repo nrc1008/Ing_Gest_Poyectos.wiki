@@ -7,6 +7,26 @@ Sin embargo, es crucial evitar problemas comunes como la inflación de estimacio
 
 En resumen, Scrum no se limita a un conjunto de prácticas y herramientas, sino que se basa en principios sólidos y en una cultura organizacional que promueve la colaboración y el compromiso. Las personas son el núcleo de su funcionamiento, y tanto los artefactos como los eventos sirven como vehículos para alcanzar la entrega continua de valor y la mejora constante. La flexibilidad de Scrum se potencia mediante prácticas complementarias que se adaptan al contexto del equipo, asegurando así su efectividad en la gestión de proyectos. 
 # Glosario de términos
+1. Metodología ágil: Forma de trabajar que prioriza hacer cosas de manera rápida y constante, adaptándose a los cambios. 
+
+2. Cultura organizacional: Forma en que el grupo de personas comparte sus valores y actitudes, lo que afecta cómo trabajan juntos. 
+
+3. Liderazgo efectivo: Habilidad para guiar y ayudar al equipo a trabajar bien juntos, motivándolos y asegurándose de que estén felices. 
+
+4. Estimación de esfuerzo: Proceso de determinar la cantidad de trabajo necesaria para completar una tarea o funcionalidad específica dentro de un proyecto. 
+
+5. Gestión de proyectos: Conjunto de actividades y técnicas utilizadas para planificar, ejecutar y controlar el desarrollo de un proyecto, con el objetivo de alcanzar sus objetivos dentro del tiempo y el presupuesto establecidos. 
+
+6. Distorsiones en la productividad: Factores que afectan negativamente la eficiencia y el rendimiento del equipo, como la sobreestimación de tareas o la falta de claridad en los objetivos. 
+
+7. Flexibilidad: Capacidad de adaptarse y responder de manera efectiva a los cambios y desafíos que surgen durante el desarrollo de un proyecto, sin comprometer la calidad o el rendimiento. 
+
+8. Iteración: Proceso de repetir una serie de pasos o acciones para lograr un objetivo, especialmente en el desarrollo de software. 
+
+9. Autocrítica: Capacidad de evaluar de manera objetiva el propio trabajo o el de un equipo, identificando áreas de mejora. 
+
+10. Adaptabilidad: Capacidad de ajustarse y cambiar de dirección rápidamente en respuesta a nuevas circunstancias o información. 
+
 # Diagrama conceptual
 # Preguntas de comprensión
 # Enlaces de interés
