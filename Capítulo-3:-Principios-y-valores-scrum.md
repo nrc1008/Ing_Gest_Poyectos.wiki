@@ -28,5 +28,7 @@ En resumen, Scrum no se limita a un conjunto de prácticas y herramientas, sino 
 10. Adaptabilidad: Capacidad de ajustarse y cambiar de dirección rápidamente en respuesta a nuevas circunstancias o información. 
 
 # Diagrama conceptual
+
+
 # Preguntas de comprensión
 # Enlaces de interés
