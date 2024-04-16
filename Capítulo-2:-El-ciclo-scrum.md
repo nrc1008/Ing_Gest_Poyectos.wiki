@@ -53,3 +53,5 @@ Permiten a los desarrolladores actualizar al equipo sobre el progreso y los impe
 
 
 # Enlaces de interés
+
+[SCRUM Master](https://www.scrummanager.com/files/scrum_master.pdf)
