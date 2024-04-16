@@ -29,5 +29,25 @@ Las reuniones diarias de Scrum permiten a los desarrolladores actualizar al equi
 10. **Medición y estimación ágil:** Enfoque utilizado en Scrum para estimar el trabajo pendiente y planificar de manera efectiva. 
 
 # Diagrama conceptual
+
+
 # Preguntas de comprensión
+
+1.- ¿Cuáles son los componentes principales de Scrum?
+
+Los componentes principales son roles, artefactos y eventos.
+
+2.- ¿Quiénes son los roles clave en Scrum y qué función desempeñan?
+
+Los roles clave son el propietario del producto, el desarrollador y el Scrum Master. Colaboran estrechamente para garantizar el éxito del proyecto.
+
+3.- ¿Qué son los sprints en Scrum y qué se produce durante ellos?
+
+Los sprints son iteraciones en las que se produce incrementos del producto, evaluados en reuniones de sprint.
+
+4.- ¿Cuál es la función de las reuniones diarias de Scrum?
+
+Permiten a los desarrolladores actualizar al equipo sobre el progreso y los impedimentos.
+
+
 # Enlaces de interés
