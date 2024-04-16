@@ -46,6 +46,9 @@ Las metodologías ágiles como Scrum representan una revolución desde su concep
 13. **Gestión Predictiva vs. Gestión Evolutiva:** Contraste entre la planificación tradicional, que busca resultados predecibles, y enfoques ágiles que favorecen la adaptabilidad y la respuesta rápida a las condiciones cambiantes.
 
 # Diagrama conceptual
+
+![Diagrama conceptual Introducción (Scrum Master)](https://github.com/nrc1008/Ing_Gest_Poyectos#:~:text=DiagramaCapi%CC%81tulo1.drawio)
+
 # Preguntas de comprensión
 1. **¿Cuál es el papel del Propietario del Producto en Scrum y cuáles son sus principales responsabilidades?**
 
