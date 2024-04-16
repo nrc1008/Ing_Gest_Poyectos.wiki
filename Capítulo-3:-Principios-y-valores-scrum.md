@@ -28,7 +28,7 @@ En resumen, Scrum no se limita a un conjunto de prácticas y herramientas, sino 
 10. Adaptabilidad: Capacidad de ajustarse y cambiar de dirección rápidamente en respuesta a nuevas circunstancias o información. 
 
 # Diagrama conceptual
-<img width="985" alt="Captura de pantalla 2024-04-15 a les 17 20 37" src="https://github.com/nrc1008/Ing_Gest_Poyectos/assets/162798295/7d7df9e0-2f0b-443c-9765-4ec78d0e907e">
+![Diagrama conceptual capítulo 3](https://github.com/nrc1008/Ing_Gest_Poyectos/blob/main/DiagramaCapitulo3.png)
 
 # Preguntas de comprensión
 Pregunta 1: ¿Cuáles son los roles principales en Scrum y sus responsabilidades?  
