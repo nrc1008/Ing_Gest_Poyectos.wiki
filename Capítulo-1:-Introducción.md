@@ -65,5 +65,7 @@ La Retrospectiva del Sprint es una reunión crítica que se celebra al final de 
 
 # Enlaces de interés
 [Los 12 principios del Manifiesto Ágil](https://es.linkedin.com/pulse/analizando-los-12-principios-del-manifiesto-agile-valio-spa)
+
 [¿Qué es la gestión de proyectos?](https://www.youtube.com/watch?v=MlyrriEzx3o)
+
 [Predictive and Adaptive Project Management](https://www.professionaldevelopment.ie/predictive-and-adaptive-project-management)
