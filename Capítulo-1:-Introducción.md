@@ -47,7 +47,7 @@ Las metodologías ágiles como Scrum representan una revolución desde su concep
 
 # Diagrama conceptual
 
-![Diagrama conceptual Introducción (Scrum Master)](https://github.com/nrc1008/Ing_Gest_Poyectos#:~:text=DiagramaCapi%CC%81tulo1.drawio)
+![Diagrama conceptual Introducción (Scrum Master)](https://github.com/nrc1008/Ing_Gest_Poyectos/blob/main/DiagramaCapi%CC%81tulo1.png)
 
 # Preguntas de comprensión
 1. **¿Cuál es el papel del Propietario del Producto en Scrum y cuáles son sus principales responsabilidades?**
