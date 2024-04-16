@@ -47,4 +47,23 @@ Las metodologías ágiles como Scrum representan una revolución desde su concep
 
 # Diagrama conceptual
 # Preguntas de comprensión
+1. **¿Cuál es el papel del Propietario del Producto en Scrum y cuáles son sus principales responsabilidades?**
+
+El Propietario del Producto es crucial en Scrum, encargándose de maximizar el valor del producto entregado. Este rol implica definir claramente y priorizar las funcionalidades del producto, manejar eficazmente la Pila del Producto y asegurar que el desarrollo del producto esté alineado con las necesidades y expectativas de los usuarios y otros stakeholders.
+
+2. **¿Cuáles son las diferencias fundamentales entre la gestión ágil y la gestión predictiva?**
+
+La gestión ágil se centra en la adaptabilidad y la capacidad de ajustarse rápidamente a cambios durante el desarrollo del proyecto, aprovechando el feedback continuo y las condiciones dinámicas del entorno. En contraste, la gestión predictiva se caracteriza por un enfoque estructurado con planes rigurosos y detallados establecidos desde el inicio, y cambios mínimos durante la ejecución del proyecto.
+
+3. **¿Cómo apoyan los sprints la adaptabilidad de los proyectos gestionados bajo Scrum?**
+
+En Scrum, los sprints son ciclos de desarrollo definidos que facilitan la incorporación ágil de cambios basados en retroalimentación al final de cada sprint. Esta estructura permite adaptaciones continuas, lo que ayuda al proyecto a responder de manera efectiva a las necesidades cambiantes y a las expectativas del mercado.
+
+4. **¿Qué objetivo tiene la Retrospectiva del Sprint en Scrum y qué impacto tiene en el proyecto?**
+
+La Retrospectiva del Sprint es una reunión crítica que se celebra al final de cada sprint, donde el equipo reflexiona sobre los éxitos y los desafíos del sprint anterior. Este proceso es fundamental para la mejora continua, ya que permite al equipo identificar y planificar ajustes específicos en sus métodos y procesos de trabajo, aumentando así la eficiencia y efectividad del proyecto a lo largo del tiempo.
+
 # Enlaces de interés
+[Los 12 principios del Manifiesto Ágil](https://es.linkedin.com/pulse/analizando-los-12-principios-del-manifiesto-agile-valio-spa)
+[¿Qué es la gestión de proyectos?](https://www.youtube.com/watch?v=MlyrriEzx3o)
+[Predictive and Adaptive Project Management](https://www.professionaldevelopment.ie/predictive-and-adaptive-project-management)
