@@ -31,4 +31,13 @@ En resumen, Scrum no se limita a un conjunto de prácticas y herramientas, sino 
 <img width="985" alt="Captura de pantalla 2024-04-15 a les 17 20 37" src="https://github.com/nrc1008/Ing_Gest_Poyectos/assets/162798295/7d7df9e0-2f0b-443c-9765-4ec78d0e907e">
 
 # Preguntas de comprensión
+Pregunta 1: ¿Cuáles son los roles principales en Scrum y sus responsabilidades?  
+
+Respuesta 1: Los roles principales en Scrum son el Propietario del Producto, los Desarrolladores y el Scrum Master. El Propietario del Producto prioriza requisitos y comunica la visión, los Desarrolladores crean incrementos y mantienen un ritmo sostenible, y el Scrum Master facilita el proceso. 
+
+Pregunta 2: ¿Qué son los artefactos en Scrum y cómo contribuyen al proceso?  
+
+Respuesta 2: Los artefactos en Scrum son elementos como la Pila del Producto y del Sprint, que ayudan a gestionar el trabajo y a asegurar la entrega continua de valor y la mejora constante. 
+
 # Enlaces de interés
+[Scrum level](https://scrumlevel.com/index.html )
