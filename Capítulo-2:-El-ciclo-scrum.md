@@ -30,7 +30,7 @@ Las reuniones diarias de Scrum permiten a los desarrolladores actualizar al equi
 
 # Diagrama conceptual
 
-![image](https://github.com/nrc1008/Ing_Gest_Poyectos/assets/162734054/d04b743d-5f14-4598-bfc0-251c895a0383)
+![image](https://github.com/nrc1008/Ing_Gest_Poyectos/blob/main/Diagrama%20capitulo%202.png)
 
 
 # Preguntas de comprensión
