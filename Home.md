@@ -1,4 +1,4 @@
-Somos el equipo de trabajo (identificador de grupo teoría) de la Universidad de Burgos del Grado de Ingeniería de la Salud.
+Somos el equipo de trabajo 102 de la Universidad de Burgos del Grado de Ingeniería de la Salud.
 
 **María Gómez Aparicio (mga1038), Adrián Martín Fuentes (amf1014) y Niamey Rey Clar (nrc1008).**
 
